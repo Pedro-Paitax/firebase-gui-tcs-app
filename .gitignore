@@ -1,0 +1,84 @@
+# =========================
+# GERAL
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# NODE / NPM
+# =========================
+node_modules/
+**/node_modules/
+
+# Lock files (opcional — mantenha se quiser versionar)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# =========================
+# AMBIENTE / SEGREDOS
+# =========================
+.env
+.env.*
+!.env.example
+
+# Firebase / credenciais
+**/serviceAccountKey.json
+**/firebase-debug.log
+**/.firebase/
+
+# =========================
+# BUILD / DIST
+# =========================
+dist/
+build/
+out/
+coverage/
+
+# Vite
+frontend/dist/
+frontend/.vite/
+
+# =========================
+# TYPESCRIPT
+# =========================
+*.tsbuildinfo
+
+# =========================
+# CACHE / FERRAMENTAS
+# =========================
+.cache/
+.eslintcache
+.turbo/
+.vscode/
+.idea/
+
+# =========================
+# SISTEMA OPERACIONAL
+# =========================
+$RECYCLE.BIN/
+ehthumbs.db
+
+# =========================
+# BACKEND ESPECÍFICO
+# =========================
+backend/dist/
+backend/build/
+
+# =========================
+# FRONTEND ESPECÍFICO
+# =========================
+frontend/dist/
+frontend/node_modules/
+frontend/.env
+frontend/.env.*
+
+# =========================
+# VERCEL
+# =========================
+.vercel
